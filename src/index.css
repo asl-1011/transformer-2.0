@@ -1,0 +1,135 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Professional Engineering Design System */
+
+@layer base {
+  :root {
+    --background: 210 20% 98%;
+    --foreground: 210 24% 16%;
+
+    /* Engineering color palette */
+    --primary: 213 78% 50%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 213 78% 65%;
+    
+    --secondary: 210 18% 87%;
+    --secondary-foreground: 210 24% 16%;
+    
+    --technical: 210 40% 12%;
+    --technical-foreground: 210 20% 98%;
+    
+    --accent: 27 96% 61%;
+    --accent-foreground: 210 24% 16%;
+    
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
+    
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+    
+    --error: 0 84% 60%;
+    --error-foreground: 0 0% 100%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-glow)));
+    --gradient-technical: linear-gradient(180deg, hsl(var(--technical)), hsl(210 40% 18%));
+    --gradient-subtle: linear-gradient(180deg, hsl(var(--background)), hsl(210 20% 95%));
+
+    /* Shadows */
+    --shadow-card: 0 4px 6px -1px hsl(var(--primary) / 0.1), 0 2px 4px -1px hsl(var(--primary) / 0.06);
+    --shadow-elevated: 0 10px 25px -3px hsl(var(--primary) / 0.1), 0 4px 6px -2px hsl(var(--primary) / 0.05);
+    --shadow-technical: 0 8px 30px -8px hsl(var(--technical) / 0.3);
+
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+
+    --card: 0 0% 100%;
+    --card-foreground: 210 24% 16%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 24% 16%;
+
+    --muted: 210 18% 93%;
+    --muted-foreground: 210 12% 55%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 213 27% 84%;
+    --input: 213 27% 84%;
+    --ring: 213 78% 50%;
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 210 24% 12%;
+    --foreground: 210 20% 95%;
+
+    --card: 210 24% 14%;
+    --card-foreground: 210 20% 95%;
+
+    --popover: 210 24% 14%;
+    --popover-foreground: 210 20% 95%;
+
+    --primary: 213 78% 55%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 213 78% 70%;
+    
+    --secondary: 210 18% 22%;
+    --secondary-foreground: 210 20% 95%;
+    
+    --technical: 210 20% 95%;
+    --technical-foreground: 210 24% 12%;
+    
+    --accent: 27 96% 61%;
+    --accent-foreground: 210 24% 12%;
+
+    --muted: 210 18% 22%;
+    --muted-foreground: 210 12% 65%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 210 18% 25%;
+    --input: 210 18% 25%;
+    --ring: 213 78% 55%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
